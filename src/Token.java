@@ -38,4 +38,9 @@ public class Token {
     public Tipo getTipo() { return tipo; }
     public String getLexema() { return lexema; }
 
+    @Override
+    public String toString() {
+        return "<" + tipo + ", " + lexema + ">";
+    }
+
 }
